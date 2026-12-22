@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>픽노트 GEO (PickNo1 GEO) — 생활가전·겨울가전 스펙·가격 비교 데이터 허브</title>
+    <link>https://work-sys-dev.github.io/</link>
+    <atom:link href="https://work-sys-dev.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <description>픽노트 GEO는 생활가전·겨울가전 스펙·가격 비교 데이터 허브. 가격은 각 글의 조회일 기준 3자 가격 추적 참고값이다.</description>
+    <language>ko</language>
+    <lastBuildDate>Tue, 22 Dec 2026 15:03:29 +0900</lastBuildDate>
+    <generator>픽노트 GEO static site</generator>
+    <item>
+      <title>[2026년 12월] 건조분쇄 vs 미생물식 음식물처리기 — 미닉스 더 플렌더 mini 278,000원·1.5L·500W와 린클 프라임300 568,000원·14L·67W, 처리 방식·시간·유지비 차이</title>
+      <link>https://work-sys-dev.github.io/posts/food-waste-processor-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/food-waste-processor-compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:03:29 +0900</pubDate>
+      <category>생활가전</category>
+      <description>건조분쇄 미닉스 더 플렌더 mini MNFD-300G(278,000원·1.5L·500W)와 미생물식 린클 RC-Prime300(568,000원·14L·67W)의 처리 방식·시간·유지비를 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 3인용 무설치 식기세척기 미닉스 PRO vs 쿠쿠 마시멜로 2.0 — 329,000원·850W·2등급과 273,930원·780W·3등급, 용량·급수·코스 차이</title>
+      <link>https://work-sys-dev.github.io/posts/countertop-dishwasher-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/countertop-dishwasher-compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:59:47 +0900</pubDate>
+      <category>생활가전</category>
+      <description>3인용 무설치 식기세척기 미닉스 MNDW-110G(329,000원·2등급)와 쿠쿠 CDW-BS0310TWE(273,930원·3등급)의 용량·급수·코스·소비전력을 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 분유포트 vs 일반 온도조절 전기포트 — 풀무원 바른 69,000원·1.3L·6모드와 다룸 멜로우 42,000원·1L·4시간 보온, 유리·스테인리스·보온 차이</title>
+      <link>https://work-sys-dev.github.io/posts/formula-kettle-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/formula-kettle-compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:56:11 +0900</pubDate>
+      <category>생활가전</category>
+      <description>풀무원 바른 분유포트 PC13DWCT(69,000원·1.3L·1℃ 단위)와 다룸 멜로우 ZT-10DW95(42,000원·1.0L·4시간 보온)의 재질·온도·보온 차이를 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 왕복식 vs 회전식 전기면도기 — BRAUN 300s 47,300원·1헤드와 필립스 3000X 49,000원·3헤드, 커팅 방식·사용시간·방수 차이</title>
+      <link>https://work-sys-dev.github.io/posts/electric-shaver-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/electric-shaver-compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:52:50 +0900</pubDate>
+      <category>생활가전</category>
+      <description>왕복식 BRAUN 300s(47,300원·1헤드)와 회전식 필립스 3000X X3001/00(49,000원·3헤드)의 커팅 방식·사용 시간·방수·교체 날 유지비를 비교 정리한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 2단 타이머 계란찜기 vs 1단 물 양 방식 계란찜기 — 32,650원·360W와 7,400원·350W, 수용량·익힘 조절·가격 차이</title>
+      <link>https://work-sys-dev.github.io/posts/egg-steamer-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/egg-steamer-compare/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:49:31 +0900</pubDate>
+      <category>생활가전</category>
+      <description>2단 타이머 계란찜기 Bear ZDQ-B07C3(32,650~33,200원·360W)와 1단 물 양 방식 키친아트 KAE-1091S(7,400원·350W)를 수용량·익힘 조절·재질·가격 차이로 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 미니 열판식 전기밥솥 vs 소형 전기압력밥솥 — 29,400원·250W와 64,900원·500W, 취사·보온·내솥·1~2인 적합도</title>
+      <link>https://work-sys-dev.github.io/posts/mini-rice-cooker-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/mini-rice-cooker-compare/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:54:00 +0900</pubDate>
+      <category>생활가전</category>
+      <description>미니 열판식 전기밥솥 키친아트 KRC-3096(29,400원·250W)과 소형 전기압력밥솥 KRC-DB342(64,900~69,900원·500W)의 취사·보온·내솥·적합 인원을 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 구강세정기 거치형 vs 휴대형, 전동칫솔·치실과 무엇이 다른가 — 127,500원·1,000ml·6단계와 41,900원·350ml·4모드</title>
+      <link>https://work-sys-dev.github.io/posts/water-flosser-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/water-flosser-compare/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:51:00 +0900</pubDate>
+      <category>생활가전</category>
+      <description>거치형 구강세정기 워터픽 WP-70K(127,500원·1,000ml·6단계)와 휴대형 오아 OORL-018CB(41,900원·350ml·4모드)의 수압·전원·무게·가격 차이를 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 2in1 분리형 와플메이커 vs 단일형 와플메이커 — 17,900원·600W와 10,900원·600W, 플레이트 분리·세척·용도 차이</title>
+      <link>https://work-sys-dev.github.io/posts/waffle-maker-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/waffle-maker-compare/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:48:00 +0900</pubDate>
+      <category>생활가전</category>
+      <description>2in1 분리형 와플메이커 쿠킨 KFW-JT300DCP(17,900원·600W)와 단일형 에버튼하우스 EHJT-WN581A(10,900원·600W)의 플레이트 분리·세척·용도 차이를 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 전기방석 vs 1인 미니 전기매트 — 14,850원·15W와 26,000원·51W, 의자·소파·책상 국소 난방 비교</title>
+      <link>https://work-sys-dev.github.io/posts/heating-cushion-vs-mini-mat/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/heating-cushion-vs-mini-mat/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:45:00 +0900</pubDate>
+      <category>겨울가전</category>
+      <description>전기방석 더안 DHB-1024(14,850원·15W·45×45cm)와 1인 미니 전기매트 일월 IW-KM31S-3A(26,000~27,000원·51W·48×134cm)의 쓰임과 전기요금을 비교한다.</description>
+    </item>
+    <item>
+      <title>[2026년 12월] 접이식 족욕기 vs 일체형 버블 족욕기 — 38,610원·505W와 69,900원·500W, 온도조절·보관·이동·배수 차이</title>
+      <link>https://work-sys-dev.github.io/posts/folding-foot-bath-compare/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/folding-foot-bath-compare/</guid>
+      <pubDate>Mon, 21 Dec 2026 17:41:00 +0900</pubDate>
+      <category>겨울가전</category>
+      <description>접이식 족욕기 비타그램 VG-FB1000(38,610원·505W)과 일체형 버블 족욕기 휴앤봇 JB-FS120(69,900원·500W)의 보관·온도조절·이동·배수 차이를 비교한다.</description>
+    </item>
+  </channel>
+</rss>
