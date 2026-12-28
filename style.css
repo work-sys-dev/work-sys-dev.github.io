@@ -13,6 +13,8 @@
   --living-soft: #e4f3ea;
   --winter: #1d4ed8;
   --winter-soft: #e7ecfb;
+  --trend: #7c3aed;
+  --trend-soft: #f1e9fd;
   --danger: #d32f2f;
   --radius: 14px;
   --wrap: 1000px;
@@ -84,17 +86,24 @@ img { max-width: 100%; height: auto; }
 .filter-btn:hover { border-color: #b9c8da; }
 #filter-all:checked ~ .filter-bar label[for="filter-all"],
 #filter-living:checked ~ .filter-bar label[for="filter-living"],
-#filter-winter:checked ~ .filter-bar label[for="filter-winter"] {
+#filter-winter:checked ~ .filter-bar label[for="filter-winter"],
+#filter-trend:checked ~ .filter-bar label[for="filter-trend"] {
   background: var(--accent); border-color: var(--accent); color: #fff;
 }
 #filter-all:checked ~ .filter-bar label[for="filter-all"] .count,
 #filter-living:checked ~ .filter-bar label[for="filter-living"] .count,
-#filter-winter:checked ~ .filter-bar label[for="filter-winter"] .count { color: #d7e6f7; }
+#filter-winter:checked ~ .filter-bar label[for="filter-winter"] .count,
+#filter-trend:checked ~ .filter-bar label[for="filter-trend"] .count { color: #d7e6f7; }
 #filter-all:focus-visible ~ .filter-bar label[for="filter-all"],
 #filter-living:focus-visible ~ .filter-bar label[for="filter-living"],
-#filter-winter:focus-visible ~ .filter-bar label[for="filter-winter"] { outline: 3px solid #f0a500; outline-offset: 2px; }
-#filter-living:checked ~ .category-section.cat-winter { display: none; }
-#filter-winter:checked ~ .category-section.cat-living { display: none; }
+#filter-winter:focus-visible ~ .filter-bar label[for="filter-winter"],
+#filter-trend:focus-visible ~ .filter-bar label[for="filter-trend"] { outline: 3px solid #f0a500; outline-offset: 2px; }
+#filter-living:checked ~ .category-section.cat-winter,
+#filter-living:checked ~ .category-section.cat-trend { display: none; }
+#filter-winter:checked ~ .category-section.cat-living,
+#filter-winter:checked ~ .category-section.cat-trend { display: none; }
+#filter-trend:checked ~ .category-section.cat-living,
+#filter-trend:checked ~ .category-section.cat-winter { display: none; }
 
 /* ---------- Cards ---------- */
 .category-section { padding: 18px 0 6px; }
@@ -108,6 +117,7 @@ img { max-width: 100%; height: auto; }
 }
 .card-living { border-top-color: var(--living); }
 .card-winter { border-top-color: var(--winter); }
+.card-trend { border-top-color: var(--trend); }
 .card-top { margin: 0 0 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .8rem; color: var(--muted); }
 .card-title { margin: 0 0 8px; font-size: 1.04rem; line-height: 1.48; letter-spacing: -.01em; }
 .card-title a { color: var(--text); text-decoration: none; }
@@ -120,6 +130,7 @@ img { max-width: 100%; height: auto; }
 .badge { display: inline-block; font-size: .78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; text-decoration: none; line-height: 1.5; }
 .badge-living { background: var(--living-soft); color: var(--living); }
 .badge-winter { background: var(--winter-soft); color: var(--winter); }
+.badge-trend { background: var(--trend-soft); color: var(--trend); }
 
 /* ---------- Guide box ---------- */
 .guide-box {
@@ -144,6 +155,20 @@ img { max-width: 100%; height: auto; }
 .post-title { margin: 0 0 10px; font-size: clamp(1.38rem, 3.4vw, 1.85rem); line-height: 1.38; letter-spacing: -.02em; }
 .post-meta { margin: 0; font-size: .88rem; color: var(--muted); }
 
+.post-body .summary-box {
+  margin: 0 0 18px; padding: 16px 18px 14px; background: var(--accent-soft);
+  border: 1px solid #c7dcf2; border-left: 5px solid var(--accent); border-radius: 10px;
+}
+.post-body .summary-box h2 { margin: 0 0 8px; padding: 0; border: 0; font-size: 1.05rem; line-height: 1.4; }
+.post-body .summary-box ul { margin: 0; padding-left: 1.2em; }
+.post-body .summary-box li { margin: 5px 0; font-size: .95rem; line-height: 1.6; }
+.post-body ol.checklist { list-style: none; padding-left: 0; }
+.post-body ol.checklist li { position: relative; padding-left: 1.7em; margin: 8px 0; }
+.post-body ol.checklist li::before {
+  content: "\2610"; position: absolute; left: 0; top: 0;
+  color: var(--accent); font-weight: 700; font-size: 1.05em; line-height: 1.6;
+}
+.post-body blockquote.notice { border-left-color: var(--trend); }
 .post-body { font-size: 1.01rem; }
 .post-body > p:first-child {
   margin: 0 0 18px; padding: 12px 16px; background: #fff4f4; border: 1px solid #f3c8c8;

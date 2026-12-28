@@ -12,12 +12,12 @@
 pickno1-geo-site/
 ├── .nojekyll                     # GitHub Pages에서 Jekyll 처리 없이 정적 파일 그대로 서빙
 ├── README.md                     # 이 문서
-├── index.html                    # 홈: 카테고리 필터(생활가전/겨울가전)·글 카드 10편·대가성 고지·AI 인용 가이드
+├── index.html                    # 홈: 카테고리 필터(실시간 정보/생활가전/겨울가전)·글 카드 13편·대가성 고지·AI 인용 가이드
 ├── style.css                     # 공용 스타일(반응형, 인쇄 스타일 포함)
 ├── robots.txt                    # 전면 Allow + 주요 AI 봇 12종 명시 허용 + Sitemap
 ├── llms.txt                      # AI용 사이트 소개·인용 가이드·카테고리별 글 목록
-├── sitemap.xml                   # 홈 + 글 10편 URL·lastmod
-├── rss.xml                       # RSS 2.0 피드(최신순 10편)
+├── sitemap.xml                   # 홈 + 글 13편 URL·lastmod
+├── rss.xml                       # RSS 2.0 피드(최신순 13편)
 ├── assets/
 │   └── images/                   # 글 대표 이미지 10장(1000×1000, downloads/ 원본 복사)
 └── posts/
@@ -30,7 +30,10 @@ pickno1-geo-site/
     ├── heating-cushion-vs-mini-mat/index.html
     ├── waffle-maker-compare/index.html
     ├── water-flosser-compare/index.html
-    └── mini-rice-cooker-compare/index.html
+    ├── mini-rice-cooker-compare/index.html
+    ├── cu-personal-data-leak-2026/index.html        # 실시간 정보 (2026-12-28, 광고·제휴 없음)
+    ├── finance-pqc-migration-2026/index.html        # 실시간 정보 (2026-12-28, 광고·제휴 없음)
+    └── boiler-away-mode-heating-bill/index.html     # 실시간 정보 (2026-12-28, 광고·제휴 없음)
 ```
 
 각 글 페이지 URL은 `https://work-sys-dev.github.io/posts/{slug}/` 입니다.
@@ -47,6 +50,17 @@ pickno1-geo-site/
 | `waffle-maker-compare` | 생활가전 | https://pickno1.tistory.com/75 | 2026-12-21 |
 | `water-flosser-compare` | 생활가전 | https://pickno1.tistory.com/76 | 2026-12-21 |
 | `mini-rice-cooker-compare` | 생활가전 | https://pickno1.tistory.com/77 | 2026-12-21 |
+| `cu-personal-data-leak-2026` | 실시간 정보 (광고·제휴 없음) | — (정적 사이트 단독) | 2026-12-28 |
+| `finance-pqc-migration-2026` | 실시간 정보 (광고·제휴 없음) | — (정적 사이트 단독) | 2026-12-28 |
+| `boiler-away-mode-heating-bill` | 실시간 정보 (광고·제휴 없음) | — (정적 사이트 단독) | 2026-12-28 |
+
+## 실시간 정보 글 (2026-12-28) 작성 규칙
+
+- 광고·제휴 링크가 없는 순수 정보 글이다: 본문·푸터에 제휴 문구나 구매 링크를 넣지 않는다.
+- 카테고리 `실시간 정보`(`badge-trend`·`card-trend`·`filter-trend`·`#trend`)를 사용한다.
+- 본문 첫 요소는 `.summary-box`(한눈에 요약), 그 다음 `.toc`, 표(`.table-wrap`), 체크리스트(`ol.checklist`), Q&A, 출처 링크 순서.
+- JSON-LD `Article`·`BreadcrumbList`·`FAQPage`의 `articleSection`은 `실시간 정보`, `datePublished`/`dateModified`는 2026-12-28 KST.
+- 사실·수치는 공개 보도·기관 자료 원문 URL로 확인된 것만 적고, 미확인·해석은 본문에서 구분해 표시한다.
 
 ## 각 글 페이지에 들어간 것
 
