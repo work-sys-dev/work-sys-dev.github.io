@@ -2,7 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://work-sys-dev.github.io/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://work-sys-dev.github.io/posts/gasoline-price-cap-lifted-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://work-sys-dev.github.io/posts/tesla-korea-price-hike-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://work-sys-dev.github.io/posts/volvo-korea-data-leak-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://work-sys-dev.github.io/posts/cu-personal-data-leak-2026/</loc>

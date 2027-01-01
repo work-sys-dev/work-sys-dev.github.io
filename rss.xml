@@ -6,8 +6,32 @@
     <atom:link href="https://work-sys-dev.github.io/rss.xml" rel="self" type="application/rss+xml" />
     <description>픽노트 GEO는 생활가전·겨울가전 스펙·가격 비교와 실시간 생활 정보를 정리한 데이터 허브. 가격은 각 글의 조회일 기준 3자 가격 추적 참고값이다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:45:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:50:00 +0900</lastBuildDate>
     <generator>픽노트 GEO static site</generator>
+    <item>
+      <title>[2027-01-01] 휘발유 최고가격제 해제 — 1월 1일 0시부터 정유사 공급가 상한 없음, 경유 1,713원·등유 1,320원은 동결</title>
+      <link>https://work-sys-dev.github.io/posts/gasoline-price-cap-lifted-2027/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/gasoline-price-cap-lifted-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:50:00 +0900</pubDate>
+      <category>실시간 정보</category>
+      <description>2027년 1월 1일 0시부터 휘발유 석유 최고가격이 해제됐다. 경유 1,713원·등유 1,320원 상한은 동결됐고, 다음 조정은 1월 15일이다. 해제 의미와 주유 전 체크리스트, 오피넷 확인법을 정리했다.</description>
+    </item>
+    <item>
+      <title>[2027-01-01] 테슬라 모델3·모델Y 가격 인상 — 6개 트림 중 4개 110만~170만 원↑, 4,699만·4,999만 원 기본형은 동결</title>
+      <link>https://work-sys-dev.github.io/posts/tesla-korea-price-hike-2027/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/tesla-korea-price-hike-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:50:00 +0900</pubDate>
+      <category>실시간 정보</category>
+      <description>2027년 1월 1일부터 테슬라 모델3·모델Y 6개 트림 중 4개가 110만~170만 원 인상됐다. 기본형 모델3 RWD 4,699만 원, 모델Y 프리미엄 RWD 4,999만 원은 동결됐다. 2027년 전기차 보조금·세제 혜택 변화와 구매 체크리스트를 정리했다.</description>
+    </item>
+    <item>
+      <title>[2027-01-01] 볼보자동차코리아 DMS 해킹 개인정보 유출 가능성 — 성명·이메일·전화번호·성별·생년월일 5개 항목, 문의·신고 1588-1777</title>
+      <link>https://work-sys-dev.github.io/posts/volvo-korea-data-leak-2027/</link>
+      <guid isPermaLink="true">https://work-sys-dev.github.io/posts/volvo-korea-data-leak-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:50:00 +0900</pubDate>
+      <category>실시간 정보</category>
+      <description>볼보자동차코리아가 딜러관리시스템(DMS) 외부 비인가 접근으로 일부 고객의 이름·이메일·전화번호·성별·생년월일 등이 유출됐을 가능성을 알렸다. 유출 의심 시점은 2026년 12월 30일이며 실제 유출 여부는 조사 중이다. 대응법과 신고 창구를 정리했다.</description>
+    </item>
     <item>
       <title>[2026-12-28] CU 점주·근무자 4만 8,469명 개인정보 유출 — 유출 항목·원인과 지금 당장 할 일 (비밀번호 변경·스미싱 주의·118 신고)</title>
       <link>https://work-sys-dev.github.io/posts/cu-personal-data-leak-2026/</link>
